@@ -1,0 +1,12 @@
+# Request: who we're looking for and the area to sweep (metres, map frame)
+string target_name
+float64 x_min
+float64 x_max
+float64 y_min
+float64 y_max
+float64 spacing
+---
+# Response
+bool accepted
+string message
+int32 num_waypoints
